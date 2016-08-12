@@ -6,7 +6,7 @@ SHR Website Service Positioning
 ### Audience
 * Executives who are 1) early adopters and 2) budget decision makers and represent the following POV’s
 IT
-* HealthIT Policy (standards groups like HL7 dorks, FHIR)
+* HealthIT Policy (standards groups like HL7, FHIR)
 * Physicians/Nurses
 * Business Process/Quality Improvement
 * Patient Advocates
