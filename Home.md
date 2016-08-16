@@ -29,15 +29,15 @@ IT
 
 
 ### Tag line:
-
+##Standard Health Record
 **capture the right data, the same way, every time.**
-
-option 2) a simple, computable spec that defines core human attributes for care.
 
 By-line:
 
 A US Standard Health Record is:
+* .. a simple, computable spec that defines core human attributes for care,
 * .. aimed at emergency and primary care,
+* .. a grammar that places the patient as the atomic unit, 
 * .. understandable and verifiable by clinicians, patients, and algorithms,
 * .. open source software, and
 * .. critical to solving healthcare semantic interoperability.
@@ -47,6 +47,7 @@ A US Standard Health Record is:
 * The Core of Care (overview of SHR, tie it into being part of and getting ahead of trends in standardized care, interop, record burden)
 * Simple business case
 * Understanding our science (technology)
+* Bending Policy
 * Evidence
 * Better Patient Outcomes (ID, error rates, CQMs)
 * Integration and support
