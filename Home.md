@@ -29,15 +29,14 @@ IT
 
 
 ### Tag line:
-##Standard Health Record
+####Standard Health Record
 **capture the right data, the same way, every time.**
 
-By-line:
 
 A US Standard Health Record is:
 * .. a simple, computable spec that defines core human attributes for care,
 * .. aimed at emergency and primary care,
-* .. a grammar that places the patient as the atomic unit, 
+* .. anchors the patient as the atomic unit, 
 * .. understandable and verifiable by clinicians, patients, and algorithms,
 * .. open source software, and
 * .. critical to solving healthcare semantic interoperability.
