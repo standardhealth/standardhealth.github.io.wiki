@@ -14,7 +14,7 @@ IT
 ### Objective
 * Move decision-making executives closer, and more quickly, to adopting SHR
 * Embed messaging that speaks to the different types of decision-making executives
-* Counter-balance standards competitors (HL7, FHIR, CCD) getting more coverage
+* Counter-balance standards (HL7, FHIR, CCD) getting more coverage
 * Establish and enhance SHR's brand and reputation
 
 ### Strategy
