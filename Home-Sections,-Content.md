@@ -35,11 +35,17 @@ By leveraging existing standards within the US and internationally, it will allo
 (Timeline): 
 
 1) 2016. Define the components of a standard, digital health record v01.
+
 2) Demonstrate a centralized, open source, pilot HIE with SHR for Massachusetts.
+
 3) Conduct limited pilots using Personal Health Information (PHI).
+
 4) 2018. Conduct a large scale trial in Massachusetts using Personal Health Information.
+
 5) Establish a new certification for Health Information Exchange’s, based on the ability to store, merge, and disseminate SHRs (certified HIE).
+
 6) Establish a DURSA (Data Use and Reciprocal Support Agreement) that permits SHRs to be passed between HIEs and authorized parties.
+
 7) Work with Commonwealth of Massachusetts to establish digital healthcare policies, including an opt-out HIE policy.
 
 (Call-to-action):
