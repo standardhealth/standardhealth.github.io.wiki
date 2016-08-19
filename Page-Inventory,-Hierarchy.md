@@ -37,3 +37,45 @@ Resources
 Get Involved
 * Feedback, contact
 * Commitment levels
+
+
+
+For developers, healthIT + policy site:
+
+Home Page
+* tagline
+* headline, subhead
+* the core of care, shr overview
+* the spec
+* get started
+* footer
+
+About
+* the SHR initiative
+* MITRE Team
+* Blue Ribbon panel
+* Blue Ribbon Charge
+* About MITRE
+* News
+
+The Spec
+* SHR content, detailed interactive SHR exploration
+* Download spec (xls, pdf, etc)
+* Demos
+* Forums
+* Future extensions
+
+Tutorials
+* Get Started in 100 seconds
+* Detailed documentation
+* Developer FAQ, forums
+
+Community
+* Forums, discussions
+* SHR collaborators
+* SHR-based projects
+
+Feedback
+* Feedback, contact
+* Commitment levels
+
