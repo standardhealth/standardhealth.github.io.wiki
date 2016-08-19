@@ -1,4 +1,4 @@
-For high-level messaging site:
+## For high-level messaging site:
 
 Home Page
 * tagline
@@ -40,7 +40,8 @@ Get Involved
 
 
 
-For developers, healthIT + policy site:
+
+## For developers, healthIT + policy site:
 
 Home Page
 * tagline
