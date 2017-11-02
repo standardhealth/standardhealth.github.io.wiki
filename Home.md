@@ -29,8 +29,7 @@ IT
 
 
 ### Tag line:
-####Standard Health Record
-**capture the right data, the same way, every time.**
+#### Standard Health Record: **One human, one health record**
 
 
 A US Standard Health Record is:
