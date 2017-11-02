@@ -1,5 +1,3 @@
-# Processing HL7's FHIR IG for SHR.org
-
 ## Tools:
 In order to process the output FHIR IG to redirect from the appropriate pages on shr.org, we will need the following technologies:
 
