@@ -46,7 +46,7 @@ SHR.org needs updated versions of the SHR Specification HTML files anytime chang
 2. Enter the SHR CLI directory
 3. Set up your local enviornment for the SHR CLI. To do this, see the setup section of the [SHR CLI Readme](https://github.com/standardhealth/shr-cli#setting-up-the-environment)
 4. Exporting SHR to Markdown, HTML, JSON, and FHIR. To do this, see the export section of the [SHR CLI Readme](https://github.com/standardhealth/shr-cli#exporting-shr-to-markdown-html-json-and-fhir)
-5. Rename the output SHR JSON file, found in `some/path/to/shr_cli/out/json`, from `definitons.json` to `data.json`.
+5. Rename the output SHR JSON file, found in `some/path/to/shr_cli/out/json`, from `definitions.json` to `data.json`.
 6. Copy `data.json` from `some/path/to/shr_cli/out/json` to `/some/path/to/spec_json2html/assets/data/`. If this asks to rewrite a file, allow it. Should you need to revert to the old json file, you can always use git to [checkout an older commit](https://stackoverflow.com/questions/1173676/how-can-i-check-out-a-particular-version-of-one-file-in-git)
 7. From the central SSVE directoty, `/some/path/to/spec_json2html/`, use the grunt command -- `grunt` -- to generate a new copy of the HTML files, output located in `some/path/to/spec_json2html/dist/shr`.
 8. Copy over all the output shr files into the SHR Sandbox, from `some/path/to/spec_json2html/dist/shr` to `some/path/to/your-fork-of-shr/shr`.  If this asks to rewrite files, you should allow it.
