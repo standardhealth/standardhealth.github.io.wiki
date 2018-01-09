@@ -52,6 +52,16 @@ SHR.org needs updated versions of the SHR Specification HTML files anytime chang
 8. Copy over all the output shr files into the SHR Sandbox, from `some/path/to/spec_json2html/dist/shr` to `some/path/to/your-fork-of-shr/shr`.  If this asks to rewrite files, you should allow it.
 9. From the SHR fork central directory, build the project using `bundle exec jekyll serve`. You should then be able to view the project by visiting `localhost:4000` in your browser.
 
+## Update the SHR Reference Models
+SHR.org needs an updated version of the shr reference models anytime changes are made to the SHR specification. Below you will see the steps required to build a new version of the SHR Reference Model.
+
+1. Ensure that you have [shr-json-javadoc](https://github.com/standardhealth/shr-json-javadoc) cloned on your local machine.
+2. Enter the shr-json-javadoc directory.
+3. Follow the README in the repository.
+4. Copy the output folder, `reference-model`, to `some/path/to/your-fork-of-shr/reference-model`
+
+You can view the reference models in your browser by opening `reference-model/index.html`
+
 ## Deploy to Sandbox
 Below you will find the steps involved in deploying all of your changes to your sandbox fork. This will be how you test changes before deploying anything out to production.
 
