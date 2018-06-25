@@ -59,7 +59,7 @@ SHR.org needs an updated version of the shr reference models anytime changes are
 2. Enter the SHR CLI directory
 3. Set up your local enviornment for the SHR CLI. To do this, see the setup section of the [SHR CLI Readme](https://github.com/standardhealth/shr-cli#setting-up-the-environment)
 4. Exporting SHR to Markdown, HTML, JSON, and FHIR. To do this, see the export section of the [SHR CLI Readme](https://github.com/standardhealth/shr-cli#exporting-shr-to-markdown-html-json-and-fhir)
-5. Copy the contents of the Modeldoc output (`./out/modeldoc) to the `reference-model` of your fork, that is to `some/path/to/your-fork-of-shr/reference-model`, replacing all previous files in the folder.
+5. Copy the contents of the Modeldoc output (`./out/modeldoc`) to the `reference-model` of your fork, that is to `some/path/to/your-fork-of-shr/reference-model`, replacing all previous files in the folder.
 
 You can view the reference models in your browser by opening `reference-model/index.html`
 
