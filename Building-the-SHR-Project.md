@@ -42,7 +42,7 @@ After this, your fork of SHR.org should contain updated FHIR IG files.
 ## Update the SHR Specification
 SHR.org needs updated versions of the SHR Specification HTML files anytime changes are made to the SHR specification. Below you will see the steps required to build a new version of the SHR Spec HTML files and to move it into the appropriate SHR project folder.
 
-1. Ensure that you have both the [SHR_Spec](https://github.com/standardhealth/shr_spec) and the [SHR_Command-Line Interface](https://github.com/standardhealth/shr-cli) cloned on your local machine.
+1. Ensure that you have the [SHR_Spec](https://github.com/standardhealth/shr_spec), the [SHR_Command-Line Interface](https://github.com/standardhealth/shr-cli), and the [Spec-JSON-to-HTML tool](https://github.com/standardhealth/spec_json2html) cloned and set up on your local machine.
 2. Enter the SHR CLI directory
 3. Set up your local enviornment for the SHR CLI. To do this, see the setup section of the [SHR CLI Readme](https://github.com/standardhealth/shr-cli#setting-up-the-environment)
 4. Exporting SHR to Markdown, HTML, JSON, and FHIR. To do this, see the export section of the [SHR CLI Readme](https://github.com/standardhealth/shr-cli#exporting-shr-to-markdown-html-json-and-fhir)
@@ -82,4 +82,3 @@ Below you will find the steps involved in deploying all of your changes in your 
 5. If everything checks out, [issue a pull request](https://help.github.com/articles/creating-a-pull-request-from-a-fork/) with the main repository.
 6. Wait for someone in the collaborative to review your changes, merge to master, and see your contributions go live!
 7. After your pull request has been merged, remove the CNAME file from your local repo again. Make sure to put this off until the changes have merged; pull requests continue to monitor changes you make even after you make the request.
-
