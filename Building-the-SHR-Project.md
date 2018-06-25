@@ -34,7 +34,7 @@ The FHIR IG needs to be updated anytime changes are made to the SHR specificatio
 6. Ensure that Jekyll ([Mac/Linux](https://jekyllrb.com/) or [Windows](http://jekyll-windows.juthilo.com/1-ruby-and-devkit/)) is installed on your machine
 7. Generate the IG, instructions for which can be found in this section of the [SHR CLI Readme](https://github.com/standardhealth/shr-cli#creating-the-fhir-implementation-guide). If your system requires a proxy to access the internet, you'll need to take a more complex approach than above as [described here](https://github.com/standardhealth/shr-cli#creating-the-fhir-implementation-guide-using-an-http-proxy)
 8. Append YAML front-matter providing redirect links to pages whose SHR IG canonical links differ from those of the SHR.org links. From within the `./out/fhir` directory, run `python3 shr-format-FHIR-files.py`. 
-9. Copy and paste the FHIR IG content into your fork of the shr.org project, into the file folder. That is, into `/some/path/to/your-fork-of-shr/fhir`
+9. Copy and paste the FHIR IG content (the contents of `./out/fhir/guide/output` into your fork of the shr.org project, into the file folder. That is, into `/some/path/to/your-fork-of-shr/fhir`
 
 After this, your fork of SHR.org should contain updated FHIR IG files.
 
