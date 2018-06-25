@@ -52,6 +52,8 @@ SHR.org needs updated versions of the SHR Specification HTML files anytime chang
 8. Copy over all the output shr files into the SHR Sandbox, from `some/path/to/spec_json2html/dist/shr` to `some/path/to/your-fork-of-shr/shr`.  If this asks to rewrite files, you should allow it.
 9. From the SHR fork central directory, build the project using `bundle exec jekyll serve`. You should then be able to view the project by visiting `localhost:4000` in your browser.
 
+TODO: Automatically update date modified.
+
 ## Update the SHR Reference Models
 SHR.org needs an updated version of the shr reference models anytime changes are made to the SHR specification. Below you will see the steps required to build a new version of the SHR Reference Model.
 
